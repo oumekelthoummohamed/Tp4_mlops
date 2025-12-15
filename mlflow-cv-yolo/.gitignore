@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# YOLO & ML artifacts
+runs/
+yolov8n.pt
+yolov8m.pt
+*.pt
+*.pth
+*.ckpt
+
+# Data (large)
+data/tiny_coco/
+data/coco*/
+
+# MLflow (local run)
+mlruns/
+mlflow.db
+
+# DVC cache
+.dvc/cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+temp/
